@@ -1,0 +1,1 @@
+“Should you ever find yourself on your path, moving along in spite of fear, wondering if you’re ready or not to rise to the next level, chances are great that you will not be ready. Rise anyway.”
